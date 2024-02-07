@@ -1,6 +1,7 @@
 ## Meeting Minutes February 6th 2024 —————
 Tuesday Lab
-6:53PM
+6:53PM to 8:PM
+ETLC E1-013 (Regular Tuesday lab classroom)
 Jordan Beaubien
 
 At each meeting, minutes are to be taken and be posted to GitHub -> Wiki
