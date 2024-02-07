@@ -31,6 +31,6 @@ Members Absent: None
 - admins have credentials but they do not exist
 
 
-Next Meeting: Classes for CRC Cards, Feb. 8th @ 7PM on Discord.
+Next Meeting: Classes for CRC Cards + Risk Levels and Story Points, Feb. 8th @ 7PM on Discord.
 
 ***
