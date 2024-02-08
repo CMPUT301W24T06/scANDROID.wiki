@@ -20,7 +20,7 @@ Aaliyah Wusu
 
 ## Project Part 2 Deliverables:
 
-[Product Backlog](https://github.com/orgs/CMPUT301W24T06/projects/1) (story points & risk points need to be discussed and assigned + "Note which stories will be released for the half-way checkpoint" - assign user stories to milestones, either half-way or final)
+[Product Backlog](https://github.com/orgs/CMPUT301W24T06/projects/1) (story points & risk levels need to be discussed and assigned + "Note which stories will be released for the half-way checkpoint" - assign user stories to milestones, either half-way or final)
 
 User Interface Mockups (embedded images to be added)
 
