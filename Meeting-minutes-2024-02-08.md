@@ -42,4 +42,4 @@ Members Absent: None.
 * Confirm if we would ever have to account for an attendee attending more than one event (with TA).
 * Confirm if our CRC cards will need more detail or information at this stage of development (with TA).
 
-### Next Meeting: Sunday Feb 11, 2024 @ 4pm (subject to change).
+_**Next Meeting: Sunday Feb 11, 2024 @ 4pm (subject to change).**_
