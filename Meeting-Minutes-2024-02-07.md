@@ -31,6 +31,8 @@ Members Absent: None
 ### Focusing On: 
 working on UI designs (30-35 images/screens)
 
+***
+
 ## Next Meeting: 
 Classes for CRC Cards, Risk Levels and Story Points, UI Design
 
