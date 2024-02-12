@@ -1,8 +1,6 @@
-Members attending: Daniel, Jordan, Simon, Aaliyah, Jade, Moyo.
-
-Members Absent: None.
-
 ## DURATION: 16:40 - 19:10 (2.5 hours)
+Members attending: Daniel, Jordan, Simon, Aaliyah, Jade, Moyo.
+Members Absent: None.
 
 ## GOALS FROM LAST MEETING ##
 - Finish UI
