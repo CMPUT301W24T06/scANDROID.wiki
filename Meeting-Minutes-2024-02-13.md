@@ -31,9 +31,9 @@ PART 2 DEADLINE IS FRIDAY FEBRUARY 16, 2024 !!
 
 
 ### Task Assignment
--Finishing UI: Jade, Daniel, Simon
--Finishing CRC Cards: Jordan, Aaliyah, Moyo
--Finishing Backlog/User Stories: Together as a team (everyone works on their own, we will discuss the end product as a team. User stories assigned by whoever did the "Risk Level" for that user story)
+- Finishing UI: Jade, Daniel, Simon
+- Finishing CRC Cards: Jordan, Aaliyah, Moyo
+- Finishing Backlog/User Stories: Together as a team (everyone works on their own, we will discuss the end product as a team. User stories assigned by whoever did the "Risk Level" for that user story)
 
 
 ## GOALS FOR NEXT MEETING (Thursday, February 15, 2024 - 18:00-21:00)
