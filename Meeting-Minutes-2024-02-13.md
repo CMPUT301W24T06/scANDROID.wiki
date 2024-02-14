@@ -1,6 +1,6 @@
 ## DURATION: 18:10-18:50 (40 minutes)
-Members attending: Daniel, Jordan, Simon, Aaliyah, Jade, Moyo.
-Members Absent: None.
+- Members attending: Daniel, Jordan, Simon, Aaliyah, Jade, Moyo.
+- Members Absent: None.
 
 PART 2 DEADLINE IS FRIDAY FEBRUARY 16, 2024 !!
 
