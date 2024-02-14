@@ -12,7 +12,7 @@ PART 2 DEADLINE IS FRIDAY FEBRUARY 16, 2024 !!
 
 ## TOPICS DISCUSSED IN LAB
 
-1. Discussed our questions with the TA.
+ Discussed our questions with the TA.
    - UI Admin implementation
    - Browsing image descriptions (to be answered)
    - Login implementation (our solution works)
@@ -31,7 +31,7 @@ PART 2 DEADLINE IS FRIDAY FEBRUARY 16, 2024 !!
 
 
 ### Task Assignment
-Finishing UI: Jade, Daniel, Simon
+Finishing UI: Jade, Daniel, Simon \n
 Finishing CRC Cards: Jordan, Aaliyah, Moyo
 Finishing Backlog/User Stories: Together as a team (everyone works on their own, we will discuss the end product as a team. User stories assigned by whoever did the "Risk Level" for that user story)
 
