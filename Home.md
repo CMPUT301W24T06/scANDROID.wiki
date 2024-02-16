@@ -28,7 +28,7 @@ Aaliyah Wusu
 
 Storyboard Sequences (embedded images to be added)
 
-[OOA - CRC Cards](https://lucid.app/lucidchart/c40cc53a-7be7-4607-b9e5-16707e8c96e3/edit?viewport_loc=10%2C-19%2C1859%2C1012%2C0_0&invitationId=inv_9a51ffce-7a89-40a3-b0ac-64f978745e0d) (temporary link, embedded images to be added)
+[OOA - CRC Cards](https://github.com/CMPUT301W24T06/scANDROID/wiki/Part-2:-CRC-Cards)
 
 ***
 
