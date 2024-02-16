@@ -2,25 +2,18 @@
 
 
 ### INITIAL MENU
+![Group 20](https://github.com/CMPUT301W24T06/scANDROID/assets/144630553/56b6aac6-4746-4ffa-aaaa-a64b7dffc291)
 
 
-![Group 20](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/cdcd40ad-0236-4dc9-9a9e-a982e1712a99)
+### QR CODE SCANS/RECEIVING NOTIFICATION
+<img src="https://github.com/CMPUT301W24T06/scANDROID/assets/144630553/f65570ea-157a-48e3-8d0b-e64a577733e7" width="1250">
 
 
-![Group 18](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/65216d56-8f63-4648-acbe-63035c3fd80e)
+### BROWSE EVENTS AND USERS/ADMIN ACTIVITIES
+<img src="https://github.com/CMPUT301W24T06/scANDROID/assets/144630553/7d5ff2ee-e570-454d-9398-0f64680a737f" width="1250">
 
-
-
-### HEADLINE1
-
-<img src="https://github.com/CMPUT301W24T06/scANDROID/assets/144630553/f65570ea-157a-48e3-8d0b-e64a577733e7" width="750">
-
-
-### HEADLINE4
-<img src="https://github.com/CMPUT301W24T06/scANDROID/assets/144630553/7d5ff2ee-e570-454d-9398-0f64680a737f" width="750">
-
-### HEADLINE5
-![Group 15](https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/51f29c31-251c-4213-9b66-7c04791d7c0f)
+### ORGANIZER'S EVENT ACTIVITIES
+<img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/51f29c31-251c-4213-9b66-7c04791d7c0f" width="1250">
 
 ### Screen Descriptions
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/91238995/39330a4e-246b-45aa-97b4-adba4846c74b" align="left" height="700" ></a>
