@@ -8,6 +8,9 @@
 
 ![Group 18](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/65216d56-8f63-4648-acbe-63035c3fd80e)
 
+![Group 20](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/75611583-a4d6-4865-b069-3e29f50a61d0)
+
+
 ### HEADLINE
 <a href="url"><img src="https://i.gyazo.com/ec1507af282cd3f0b9b7ea3a8a611ec9.png" align="left" height="500" ></a>
 
