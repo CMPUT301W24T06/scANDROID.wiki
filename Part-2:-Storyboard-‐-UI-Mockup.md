@@ -2,9 +2,9 @@
 
 ### HEADLINE 
 
-<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/3b89fe68-7793-4cf3-a62d-698ccdfc489b" align="left" height="500" ></a>
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/3b89fe68-7793-4cf3-a62d-698ccdfc489b" align="left" height="400" ></a>
 
-<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/3b89fe68-7793-4cf3-a62d-698ccdfc489b" align="right" height="500" ></a>
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/3b89fe68-7793-4cf3-a62d-698ccdfc489b" align="right" height="400" ></a>
 
 <a href="url"><img src="https://i.gyazo.com/ec1507af282cd3f0b9b7ea3a8a611ec9.png" align="left" height="500" ></a>
 
