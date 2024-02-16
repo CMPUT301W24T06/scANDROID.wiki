@@ -20,6 +20,8 @@
 
 
 
+![Group 15](https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/51f29c31-251c-4213-9b66-7c04791d7c0f)
+
 
 
 
