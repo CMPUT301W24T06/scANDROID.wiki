@@ -1,10 +1,12 @@
 --storyboard goes here--
 
-
+### HEADLINE 
 <img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/3b89fe68-7793-4cf3-a62d-698ccdfc489b" width="500">
 
 
 <img src="https://i.gyazo.com/ec1507af282cd3f0b9b7ea3a8a611ec9.png" width="500">
+
+### HEADLINE
 
 <img src="https://i.gyazo.com/fd9d424ae170e49cea03435c206d7f7f.png" width="750">
 
