@@ -6,7 +6,7 @@
 
 <img src="https://i.gyazo.com/ec1507af282cd3f0b9b7ea3a8a611ec9.png" width="500">
 
-<img src="https://i.gyazo.com/fd9d424ae170e49cea03435c206d7f7f.png" width="500">
+<img src="https://i.gyazo.com/fd9d424ae170e49cea03435c206d7f7f.png" width="750">
 
 
 
