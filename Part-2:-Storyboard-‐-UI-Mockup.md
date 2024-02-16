@@ -4,7 +4,7 @@
 <img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/3b89fe68-7793-4cf3-a62d-698ccdfc489b" width="500">
 
 
-<img src="https://i.gyazo.com/67489fe7880520d00fd239f4a5e9e98a.png" width="500">
+<img src="https://i.gyazo.com/ec1507af282cd3f0b9b7ea3a8a611ec9.png" width="500">
 
 
 
