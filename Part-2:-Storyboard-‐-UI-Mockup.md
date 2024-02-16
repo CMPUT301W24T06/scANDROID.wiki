@@ -4,7 +4,7 @@
 ### INITIAL MENU
 
 
-file:///C:/Users/danil/Downloads/Group%2020.svg
+
 
 ![Group 18](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/65216d56-8f63-4648-acbe-63035c3fd80e)
 
