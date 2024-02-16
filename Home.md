@@ -28,7 +28,7 @@ Aaliyah Wusu
 
 Storyboard Sequences (embedded images to be added)
 
-[OOA - CRC Cards](https://github.com/CMPUT301W24T06/scANDROID/wiki/Part-2:-CRC-Cards)
+[Object-Oriented Analysis : CRC Cards](https://github.com/CMPUT301W24T06/scANDROID/wiki/Part-2:-CRC-Cards)
 
 ***
 
