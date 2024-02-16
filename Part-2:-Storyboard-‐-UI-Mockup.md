@@ -1,10 +1,10 @@
 # STORYBOARD GOES HERE
 
 
-### INITIAL MENU/User editing profile
+### INITIAL MENU
 
 
-<img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/cdcd40ad-0236-4dc9-9a9e-a982e1712a99" width="750">
+![Group 20](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/cdcd40ad-0236-4dc9-9a9e-a982e1712a99)
 
 
 ![Group 18](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/65216d56-8f63-4648-acbe-63035c3fd80e)
