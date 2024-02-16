@@ -1,4 +1,3 @@
-# STORYBOARD GOES HERE
 
 
 ### INITIAL MENU
@@ -15,7 +14,7 @@
 ### ORGANIZER'S EVENT ACTIVITIES
 <img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/51f29c31-251c-4213-9b66-7c04791d7c0f" width="1250">
 
-### Screen Descriptions
+### SCREEN DESCRIPTIONS
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/91238995/39330a4e-246b-45aa-97b4-adba4846c74b" align="left" height="700" ></a>
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/91238995/5743f5a8-c009-4203-ad20-d25e78084599" align="left" height="700" ></a>
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/91238995/f3591df7-0ca2-4dd6-ac39-7c45f97b220d" align="left" height="700" ></a>
@@ -23,5 +22,5 @@
 
 
 
-
+<br> <br/>
 [Figma](https://www.figma.com/file/eoaJXY8ZtcCo96lHzEJUai/CMPUT-301-A1?type=design&node-id=0%3A1&mode=design&t=mBK5mh3frtqwNQKR-1)
