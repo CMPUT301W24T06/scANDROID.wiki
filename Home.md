@@ -24,9 +24,7 @@ Aaliyah Wusu
 
 [Product Backlog](https://github.com/orgs/CMPUT301W24T06/projects/1) (story points & risk levels need to be discussed and assigned + "Note which stories will be released for the half-way checkpoint" - assign user stories to milestones, either half-way or final)
 
-[User Interface Mockups](https://www.figma.com/file/eoaJXY8ZtcCo96lHzEJUai/CMPUT-301-A1?type=design&node-id=0%3A1&mode=design&t=mBK5mh3frtqwNQKR-1) (temporary link, embedded images to be added)
-
-Storyboard Sequences (embedded images to be added)
+[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T06/scANDROID/wiki/Part-2:-Storyboard-‐-UI-Mockup)
 
 [Object-Oriented Analysis : CRC Cards](https://github.com/CMPUT301W24T06/scANDROID/wiki/Part-2:-CRC-Cards)
 
