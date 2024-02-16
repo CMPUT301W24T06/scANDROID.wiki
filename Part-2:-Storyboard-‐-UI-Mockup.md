@@ -1,3 +1,5 @@
+### THE BIG PICTURE
+![image](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/6338d78f-1248-413c-a07b-cf54c69d99e8)
 
 
 ### INITIAL MENU
