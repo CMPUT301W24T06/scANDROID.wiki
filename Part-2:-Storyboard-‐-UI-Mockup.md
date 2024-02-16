@@ -12,7 +12,6 @@
 
 
 ### HEADLINE1
-<a href="url"><img src="https://i.gyazo.com/ec1507af282cd3f0b9b7ea3a8a611ec9.png" align="left" height="500" ></a>
 
 <img src="https://github.com/CMPUT301W24T06/scANDROID/assets/144630553/f65570ea-157a-48e3-8d0b-e64a577733e7" width="750">
 
