@@ -4,7 +4,10 @@
 ### INITIAL MENU
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/3b89fe68-7793-4cf3-a62d-698ccdfc489b" align="left" height="400" ></a>
 
-<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/1501abb2-7c88-4000-be1d-d309483bee0e"   ></a>
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/1501abb2-7c88-4000-be1d-d309483bee0e"     ></a>
+
+
+
 
 ![Group 18](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/65216d56-8f63-4648-acbe-63035c3fd80e)
 
