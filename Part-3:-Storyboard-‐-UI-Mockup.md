@@ -1,4 +1,24 @@
+## Project Part 3 Storyboard (March 8, 2024)
+- as of today there have been no major changes in the UI or Storyboard since Part 2
+- small changes in select screens made for convenience and aesthetic purposes are noted below in the "CHANGES" header
+- otherwise the UI remains the same and follows the same logic and design
+
+### CHANGES
+1. QRScannerActivity: "Scan QR Code" opens scanner instead of direct open from navigation (Logic can be found under header "QR CODE SCANS/RECEIVING NOTIFICATION"
+
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/f6bc435a-0161-4f34-bed4-981a008275c6" align="center" height="700" ></a>
+Part 2 vs Part 3
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/169182cf-74ba-4111-aeeb-2260f5fa4b06" align="center" height="700" >
+
+
+2. CreateEvent: Time added to creating an event (Logic can be found under header "ORGANIZER'S EVENT ACTIVITIES"
+
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/32aa05c0-31e9-4f52-a8e4-d7be850625bb" align="center" height="700" ></a>
+Part 2 vs Part 3
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/ca5eced5-7e9e-41ad-b35d-aec0728d0ee9" align="center" height="700" >
+
 ### THE BIG PICTURE
+
 ![image](https://github.com/CMPUT301W24T06/scANDROID/assets/122313746/6338d78f-1248-413c-a07b-cf54c69d99e8)
 
 
