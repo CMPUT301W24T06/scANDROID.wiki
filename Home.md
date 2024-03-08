@@ -32,7 +32,7 @@ Aaliyah Wusu
 
 ## Project Part 3 (Half-Way Checkpoint) Deliverables: 
 
-[Product Backlog](https://github.com/CMPUT301W24T06/scANDROID/wiki/Part-3:-Product-Backlog)
+[Product Backlog](https://github.com/CMPUT301W24T06/scANDROID/wiki/Part-2:-Product-Backlog)
 
 [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T06/scANDROID/wiki/Part-3:-Storyboard-%E2%80%90-UI-Mockup)
 
