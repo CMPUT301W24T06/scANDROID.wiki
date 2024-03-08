@@ -41,7 +41,6 @@ Aaliyah Wusu
 ***
 
 ## Project Part 4 (Final Checkpoint) Deliverables:
-[section will be refined]
 
 ### Addressing feedback:
 
