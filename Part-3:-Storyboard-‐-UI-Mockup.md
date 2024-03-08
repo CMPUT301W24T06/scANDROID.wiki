@@ -1,6 +1,6 @@
 ## Project Part 3 Storyboard (March 8, 2024)
 - as of today there have been no major changes in the UI or Storyboard since Part 2
-- small changes in select screens made for convenience and aesthetic purposes are noted below in the "CHANGES" header
+- small changes in select screens made for convenience and aesthetic purposes are noted below the "CHANGES" header
 - otherwise the UI remains the same and follows the same logic and design
 
 ### CHANGES
