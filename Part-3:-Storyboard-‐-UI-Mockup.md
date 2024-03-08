@@ -1,1 +1,19 @@
--
+### THE BIG PICTURE
+
+
+### INITIAL MENU
+
+### QR CODE SCANS/RECEIVING NOTIFICATION
+
+
+### BROWSE EVENTS AND USERS/ADMIN ACTIVITIES
+
+### ORGANIZER'S EVENT ACTIVITIES
+
+### SCREEN DESCRIPTIONS
+
+
+
+
+<br> <br/>
+[Figma](https://www.figma.com/file/eoaJXY8ZtcCo96lHzEJUai/CMPUT-301-A1?type=design&node-id=0%3A1&mode=design&t=mBK5mh3frtqwNQKR-1)
