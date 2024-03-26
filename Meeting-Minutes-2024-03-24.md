@@ -43,6 +43,13 @@ Everyone is pretty busy with exams and assignments still and the next meeting is
 - Personal goal for the project to be completed (excluding tests) is still April 4th.
 - Try to update the UML as you go please
 
+## Some updates about the demo
+- it will take place on April 9 and we will present to the entire lab section
+- we get 5 minutes to show the core functionality of our app
+     - everyone needs to present a portion of the app -> we should set a time to rehearse and decide what we should do
+          - we can do a skit or presentation but there should be no audio or video the demo is live and our team and project is the main focus
+          - make sure the database is populated with useful data so everyone sees how good our app is
+
 # Questions:
 - Do we need to make a page citing sources?
 - Should we still store old events in Firestore given the lag issues? Should we considering keeping them but in a separate collection?
