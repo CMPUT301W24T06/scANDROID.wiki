@@ -26,4 +26,4 @@
 - Raquib will have project demonstration after April 8th, but before April 12th
 
 # Next Meeting
-- proposed : Friday, April 5th
+- proposed : Friday, April 5th 6PM
