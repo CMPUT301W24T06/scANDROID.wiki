@@ -13,6 +13,7 @@ Live presentation in front of our lab section. Test cases will be shown to Raqui
 ### What still needs to be done?
      - Finish our part 4 deliverables by April 8th 
      - Rehearse our presentation, know who will show what
+     - HDMI connection needed in order to connect to the projector
 
 ## When are we meeting next?
 Tuesday, Tuesday, April 2 2024 @ 17:00 (during the usual scheduled lab time)
