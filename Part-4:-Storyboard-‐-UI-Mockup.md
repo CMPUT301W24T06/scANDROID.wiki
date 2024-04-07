@@ -23,6 +23,8 @@ Part 4
 
 2. CreateEventActivity: an option to set a limit for the number of attendees has been implemented checkbox text changed to address US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event. 
 
+**CreateEventActivity**
+
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/ca5eced5-7e9e-41ad-b35d-aec0728d0ee9" align="center" height="700" >
 
 Part 3
