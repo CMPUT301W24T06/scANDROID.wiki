@@ -33,6 +33,7 @@ Part 4
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/adfda8e5-4c88-4e9b-b85c-abb91547a73c" align="center" height="700" >
 
 3. Added additional status dots for events: Events used to be "Upcoming" and "Live" but now we have also added "Over" so users can still look at past events
+
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/541d1d74-4857-48d3-82e4-907226a2d871" align="center" height="700" >
 Part 3 vs Part 4
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/cb473a23-72bb-42d6-ac00-7a2b4a2cb989" align="center" height="700" >
