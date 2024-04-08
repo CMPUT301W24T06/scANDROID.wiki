@@ -4,7 +4,7 @@
 - below we can note design changes which were implemented to accommodate new user stores (see "Changes")
 - otherwise, everything remains true to what was initially promised (see the "The Big Picture")
 
-## Changes
+## CHANGES
 ### Additions
 
 1. EditEventActivity: a SignUps section was added in order to address US 01.10.01 As an organizer, I want to see who is signed up to attend my event.
@@ -18,7 +18,7 @@ vs
 Part 4
 
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/5039aaf8-9dc8-4060-8799-4aa9f454f469" align="center" height="700" >
-<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b2e286ff-a125-4f22-962e-3b9b9b9cc242" align="center" height="700" >
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/d22e56e4-311d-435e-9962-4e2f8b6e06d52" align="center" height="700" >
 
 
 2. CreateEventActivity: an option to set a limit for the number of attendees has been implemented checkbox text changed to address US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event. 
@@ -39,6 +39,20 @@ Part 4
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/541d1d74-4857-48d3-82e4-907226a2d871" align="center" height="700" >
 Part 3 vs Part 4
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/cb473a23-72bb-42d6-ac00-7a2b4a2cb989" align="center" height="700" >
+
+4. CheckInEventActivity: changed "Check In" to "Get Started" because actual check in happens in the app, we felt as though we could avoid confusion for the user
+
+**CheckInEventActivity**
+
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/f50554ab-ec48-41ee-b4d2-e961fa83e439" align="center" height="700" >
+Part 3 vs Part 4
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/5557b8e9-dd92-4f9d-bc5b-55143b24f11b" align="center" height="700" >
+
+5. EventInfoActivity: changed the checkbox to "I promise to attend this event" to address US 02.07.01
+
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/dda02643-4c6c-4f0d-80cb-ec4d8ddd3f77" align="center" height="700" >
+Part 3 vs Part 4
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/a414f93c-cc90-4244-b568-2b9de1e69e9f" align="center" height="700" >
 
 ### Removals
 1. Removal of sorting spinner in BrowseUsersFragment, BrowseEventsFragment, and EventAttendeesActivity due to redundancy since organizers are able to search 
@@ -62,10 +76,32 @@ Part 3 vs Part 4
 Part 3 vs Part 4
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/d63921be-34dc-41c2-9165-338828675e95" align="center" height="700" >
 
-3. Omitted some removal statements: general decision to not give notice for removal of profile pictures and profiles
+3. Omitted some notice statements: general decision to not give notice for removal of profile pictures and profiles
 
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b2a631bd-72ae-46c9-8413-7b21aeed92ae" align="center" height="700" >
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/4972bff9-c99f-4a11-b4e3-26191e738dbe" align="center" height="700" >
+
+4. Banner notifications were not supported on our emulators so post notifications only show as a swipe down when the phone is open
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/a99152c9-12e2-41ec-bde0-46c64ae11f58" align="center" height="700" >
+
+## THE BIG PICTURE
+
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/ac72104f-c5db-4712-9aa1-b92cd3082a2c" align="center" height="700" >
+
+### INITIAL MENU
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b6600e4f-2d59-4ce0-9699-e25da15eb8fa" align="center" height="700" >
+
+### QR CODE SCANS/RECEIVING NOTIFICATION
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b6600e4f-2d59-4ce0-9699-e25da15eb8fa" align="center" height="700" >
+
+### BROWSE EVENTS AND USERS/ADMIN ACTIVITIES
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b6600e4f-2d59-4ce0-9699-e25da15eb8fa" align="center" height="700" >
+
+### ORGANIZER'S EVENT ACTIVITIES
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b6600e4f-2d59-4ce0-9699-e25da15eb8fa" align="center" height="700" >
+
+## SCREEN DESCRIPTIONS
+
 
 
 
