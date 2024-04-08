@@ -4,6 +4,8 @@
 - below we can note design changes which were implemented to accommodate new user stores (see "Changes")
 - otherwise, everything remains true to what was initially promised (see the "The Big Picture")
 
+Link to our [Figma](https://www.figma.com/file/eoaJXY8ZtcCo96lHzEJUai/CMPUT-301-A1?type=design&node-id=0-1&mode=design&t=pLTaO1g9J9x0uhTT-0)
+
 ## CHANGES
 ### Additions
 
@@ -92,15 +94,20 @@ Part 3 vs Part 4
 <a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b6600e4f-2d59-4ce0-9699-e25da15eb8fa" align="center" height="700" >
 
 ### QR CODE SCANS/RECEIVING NOTIFICATION
-<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b6600e4f-2d59-4ce0-9699-e25da15eb8fa" align="center" height="700" >
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/7c5ecc93-7570-4d96-919e-aa2de709d3f5" align="center" height="700" >
 
 ### BROWSE EVENTS AND USERS/ADMIN ACTIVITIES
-<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b6600e4f-2d59-4ce0-9699-e25da15eb8fa" align="center" height="700" >
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/c7dfc424-b6f2-4f8b-b0a6-1345c6a67b2a" align="center" height="700" >
 
 ### ORGANIZER'S EVENT ACTIVITIES
-<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/b6600e4f-2d59-4ce0-9699-e25da15eb8fa" align="center" height="700" >
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/e98b5895-27b9-499b-9691-deb76ca990d9" align="center" height="700" >
 
 ## SCREEN DESCRIPTIONS
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/c83cb5a2-2c0d-4c70-919b-b5d7c3576e97" align="center" height="700" >
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/5c43ba00-854c-4ace-807b-6e0ddadb0567" align="center" height="700" >
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/9030903f-b53f-482e-9098-c8592b6e0645" align="center" height="700" >
+<a href="url"><img src="https://github.com/CMPUT301W24T06/scANDROID/assets/122313352/7734b308-902f-4a66-a725-0a2930eaa113" align="center" height="700" >
+
 
 
 
